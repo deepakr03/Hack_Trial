@@ -1,0 +1,5 @@
+waferID,patternID,patternName,bucket
+T20,T20-C1,Cluster,Q4
+T20,T20-ER2,EdgeRing,
+T20,T20-R3,Ring,Inner
+T20,T20-S4,Scratch,H
